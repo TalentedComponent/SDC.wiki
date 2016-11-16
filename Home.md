@@ -10,6 +10,6 @@ This software also controls servo board. Therefore, this is the central piece of
 
 In those two DARPA Challenges, SICK long range Laser scanner seems dominated the sensor technology. Every team have used at least one SICK scanner. Without it, it seems mission impossible. But I want to do video camera only approach. There are few reasons:
 1. Human driver don't need range finder to drive. It is vision only.
-2. All kind of range finder will send sound wave or laser beam to the object, that means you are detectable. Passive vision will not that easy be detected. 
+2. All kind of range finder will send sound wave or laser beam to the object, that means you are detectable by others. Passive vision will not that easy be detected. 
   
   
