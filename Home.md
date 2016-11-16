@@ -11,8 +11,19 @@ This software also controls servo board. Therefore, this is the central piece of
 In those two DARPA Challenges, SICK long range Laser scanner dominated the sensor technology. Every team have used at least one SICK scanner. Without it, it seems mission impossible. But I want to do video camera only approach. There are few reasons:
 1. Human driver don't need range finder to drive. It is vision only.
 2. All kind of range finder will send sound wave or laser beam to the object, that means you are detectable by others. Passive vision will not that easy be detected.
-3. Stereo vision may not be necessary. I don't have stereo vision, but I still can estimate the distance someway. So I am not the believer for LIDIA, range finder and stereo cameras. 
-4. Light field camera is an interesting concept. We can adjust the focus and reconstruct the environment after the shoot. 
+3. Stereo vision may not be necessary. I don't have stereo vision, but I still can estimate the distance someway. So I am not the believer for LIDAR, range finder and stereo cameras. 
+4. Light field camera is an interesting concept. We can adjust the focus and reconstruct the environment after the shoot. It also provides depth information. The only issue is the price tag and available camera models.  
+
+After DARPA challenge, self-driving car seems quite for few years. But actually is not. Maybe the small player like me is waiting for off-the-shelf technology, but big player like google, Uber and Tesla made it on the road already. By now, I believe the technology is ready, is the regulatory issue holding back the self-driving movement.
+
+October 27, 2016, George Hotz received a letter from the National Highway Traffic Administration (NHTSA) within the U.S. Department of Transportation(DOT). There is a special order directed to Comma.AI. I am curious why George Hotz doesn't reply the requests and drop his project. How hard is the meet those requests? Can our self-driving car program meet those requests. we will find out. 
+
+1. Describe in detail how the comma one is install ed in a vehicle and provide a copy of installation instructions for the comma one.
+2. Describe in detail the advanced driver assistance features of the comma one, including how those features differ from the existing features of the vehicles in which the comma one is intended to be installed.
+
+
+
+     
   
   
   
