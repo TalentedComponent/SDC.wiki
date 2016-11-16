@@ -8,8 +8,11 @@ When the second DARPA Urban challenge announced for 2007, I thought to join a Ca
 During the trip to California, I attended another robotic show. I met Steven Genter, the creator of Roborealm (http://www.roborealm.com/). Roborealm is an inexpensive computer vision program. At that time, the program is video only. The pipeline data processing structure made non-programmer background people (like me) life easier. Based on Core 2 Duo machine, normal webcam, and usb GPS unit, I could process the video at 10-15 fps, and send GPS log back to my web server. 
 This software also controls servo board. Therefore, this is the central piece of my low budget self-driving car.
 
-In those two DARPA Challenges, SICK long range Laser scanner seems dominated the sensor technology. Every team have used at least one SICK scanner. Without it, it seems mission impossible. But I want to do video camera only approach. There are few reasons:
+In those two DARPA Challenges, SICK long range Laser scanner dominated the sensor technology. Every team have used at least one SICK scanner. Without it, it seems mission impossible. But I want to do video camera only approach. There are few reasons:
 1. Human driver don't need range finder to drive. It is vision only.
-2. All kind of range finder will send sound wave or laser beam to the object, that means you are detectable by others. Passive vision will not that easy be detected. 
+2. All kind of range finder will send sound wave or laser beam to the object, that means you are detectable by others. Passive vision will not that easy be detected.
+3. Stereo vision may not be necessary. I don't have stereo vision, but I still can estimate the distance someway. So I am not the believer for LIDIA, range finder and stereo cameras. 
+4. Light field camera is an interesting concept. We can adjust the focus and reconstruct the environment after the shoot. 
+  
   
   
