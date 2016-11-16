@@ -14,7 +14,7 @@ In those two DARPA Challenges, SICK long range Laser scanner dominated the senso
 3. Stereo vision may not be necessary. I don't have stereo vision, but I still can estimate the distance someway. So I am not the believer for LIDAR, range finder and stereo cameras. 
 4. Light field camera is an interesting concept. We can adjust the focus and reconstruct the environment after the shoot. It also provides depth information. The only issue is the price tag and available camera models.  
 
-After DARPA challenge, self-driving car seems quite for few years. But actually is not. Maybe the small player like me is waiting for off-the-shelf technology, but big player like google, Uber and Tesla made it on the road already. By now, I believe the technology is ready, is the regulatory issue holding back the self-driving movement.
+After DARPA challenge, self-driving car seems quite for few years. But actually is not. Maybe the small player like me is waiting for off-the-shelf technology, but big player like google, Uber and Tesla made it on the road already. By now, I believe the technology is ready, is the regulatory issue holding the self-driving movement.
 
 October 27, 2016, George Hotz received a letter from the National Highway Traffic Administration (NHTSA) within the U.S. Department of Transportation(DOT). There is a special order directed to Comma.AI. I am curious why George Hotz doesn't reply the requests and drop his project. How hard is the meet those requests? Can our self-driving car program meet those requests. we will find out. 
 
@@ -31,7 +31,16 @@ October 27, 2016, George Hotz received a letter from the National Highway Traffi
 5. Provide a detailed description of the basis for your response to Request No.4, including a description of any testing or analysis to determine safe operating conditions for a vehicle equipped with comma one. 
 6. Describe the steps you have taken or plan to take to ensure the safe operation of a vehicle equipped with comma one, including but not limited to automated shutoff comma one features and owner education.
 7. Provide a list by make, model, model year or year of production of each vehicle for which you support or anticipate supporting use of the comma one. 
-8. 
+8. Describe in detail any steps you have taken to ensure that installation of the comma one in any supported vehicle does not have unintended consequences on the vehicle's operation. 
+9. Describe the functionality of comma one, if any, if installed in an unsupported vehicle. 
+10. Have you done any analysis or testing of the impact or potential impact of comma one on the vehicle's compliance with the FMVSS? If yes, please describe the analysis or testing the detail and provide supporting documentation. If no, describe why not. 
+11. Describe in detail how the comma one impacts a vehicle's rear-view mirror, including whether it requires removal of the rear-view mirror or the extent to which it blocks or obstructs the rear-view mirror. 
+12. State you position on how the comma one does or does not affect a vehicle's compliance with FMVSS No. 111, Rear-view mirror (49 C.F.R. & 571.111), and provide any supporting information or documentation to support your position.
+13. State the date on which you currently plan to begin selling the comma one, and provide a list of all retailers and/or websites through which you anticipate selling the comma one. 
+14. State the date on which you currently plan to begin shipping the comma one.
+15. Provide any other information which you believe supports the safety of the comma one. 
+
+ 
 
 
 
