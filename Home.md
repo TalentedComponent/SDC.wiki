@@ -22,12 +22,12 @@ October 27, 2016, George Hotz received a letter from the National Highway Traffi
 2. Describe in detail the advanced driver assistance features of the comma one, including how those features differ from the existing features of the vehicles in which the comma one is intended to be installed.
 3. Describe in detail how a vehicle driver uses the comma one and provide a copy of user instructions for the comma one. 
 4. Provide a detailed description of the conditions under which you believe a vehicle equipped with comma one may operate safety. The description must include:
-   a. The types of roadways on which a vehicle equipped with comma one may operate safely;
-   b. The geographic area in which a vehicle equipped with comma one may operate safely;
-   c. The speed range in which a vehicle equipped with comma one may operate safely;
-   d. The traffic conditions in which a vehicle equipped with comma one may operate safely;
-   e. The environmental conditions such weather or time of day in which a vehicle equipped with comma one may operate      safely; and 
-   f. The amount and type of driver inputs necessary for a vehicle equipped with comma one may operate safely.
+*    a. The types of roadways on which a vehicle equipped with comma one may operate safely;
+*    b. The geographic area in which a vehicle equipped with comma one may operate safely;
+*    c. The speed range in which a vehicle equipped with comma one may operate safely;
+*    d. The traffic conditions in which a vehicle equipped with comma one may operate safely;
+*    e. The environmental conditions such weather or time of day in which a vehicle equipped with comma one may operate      safely; and 
+*    f. The amount and type of driver inputs necessary for a vehicle equipped with comma one may operate safely.
 5. Provide a detailed description of the basis for your response to Request No.4, including a description of any testing or analysis to determine safe operating conditions for a vehicle equipped with comma one. 
 6. Describe the steps you have taken or plan to take to ensure the safe operation of a vehicle equipped with comma one, including but not limited to automated shutoff comma one features and owner education.
 7. Provide a list by make, model, model year or year of production of each vehicle for which you support or anticipate supporting use of the comma one. 
